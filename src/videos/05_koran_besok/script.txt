@@ -1,0 +1,13 @@
+KORAN BESOK — naskah final (video stok #1, dibuat Al sendiri atas instruksi L)
+129 kata, 9 shot, estimasi ~54 detik @2,4 kata/detik
+Pemeran: paperboy, banker, grandma, cop. Set: jalan downtown 1930-an + kantor koran / percetakan. Prop hero: koran + mesin cetak tua.
+
+[hook] Anak koran ini mengantar koran besok pagi — dan semua beritanya jadi kenyataan.
+[tokoh] Setiap pagi jam enam, paperboy melempar koran ke beranda rumah-rumah. Hari ini, korannya bertanggal besok.
+[korban1] Banker membaca korannya: "Bank tutup besok." Ia tertawa — sampai jam sepuluh, banknya benar-benar tutup.
+[korban2] Nenek membaca: "Hujan deras besok siang." Ia menjemur baju — dan jam dua belas, hujan turun deras.
+[bukti] Polisi memeriksa koran itu: tanggalnya besok, tintanya masih basah, tapi percetakannya tutup sejak semalam.
+[selidik] Polisi mengintai percetakan tengah malam, menunggu siapa yang mencetak koran besok.
+[temu] Tepat tengah malam, mesin cetak tua itu menyala sendiri — dan mencetak koran besok tanpa ada yang menyentuhnya.
+[penjelasan] Ternyata mesin itu mencetak berita yang akan terjadi — bukan yang sudah terjadi. Koran besok selalu benar.
+[end] Besoknya, paperboy mengantar koran lagi — dan kali ini semua orang membacanya sebelum keluar rumah.
